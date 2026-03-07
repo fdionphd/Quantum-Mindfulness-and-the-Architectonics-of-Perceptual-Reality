@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-12-31
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398428
 **Subject:** Consciousness Studies
@@ -209,8 +209,8 @@ Quantum Mindfulness represents a shift from a passive ontology to a generative o
 ***
 
 **Author Information:**
-F. Dion, Ph.D.
+Dion Fryson, Ph.D.
 ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897)
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *Quantum Mindfulness and the Architectonics of Perceptual Reality*. TUOS Press. [https://doi.org/10.5281/zenodo.18398428](https://doi.org/10.5281/zenodo.18398428)
+Dion Fryson, Ph.D. (2024). *Quantum Mindfulness and the Architectonics of Perceptual Reality*. TUOS Press. [https://doi.org/10.5281/zenodo.18398428](https://doi.org/10.5281/zenodo.18398428)
